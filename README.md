@@ -9,6 +9,17 @@
 
 </div>
 
+<div align="center">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/metro-design.svg">
+  <img src="assets/metro-design.svg" alt="Aaditya Kumar - cybersecurity, development, cloud, and AI profile tiles" width="100%">
+</picture>
+
+</div>
+
+<img src="assets/neon-divider.svg" alt="" width="100%">
+
 ## About Me
 
 I build practical security tools, developer-focused applications, and cloud projects. I enjoy turning cybersecurity concepts into useful software and continuously improving how systems detect and defend against threats.

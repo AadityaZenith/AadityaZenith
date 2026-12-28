@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Aaditya Kumar profile metro tiles</title>
+  <desc id="desc">Four colorful tiles for cybersecurity, Python development, Microsoft Azure, and artificial intelligence.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111F"/>
+      <stop offset="1" stop-color="#10172B"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#55F7D4" stroke-opacity=".055"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#02060D" flood-opacity=".55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#grid)"/>
+  <rect x="18" y="18" width="1164" height="224" rx="16" fill="none" stroke="#55F7D4" stroke-opacity=".22"/>
+
+  <g filter="url(#shadow)">
+    <rect x="38" y="38" width="520" height="184" rx="10" fill="#125D67"/>
+    <rect x="578" y="38" width="184" height="184" rx="10" fill="#7253D6"/>
+    <rect x="782" y="38" width="184" height="184" rx="10" fill="#2F73C9"/>
+    <rect x="986" y="38" width="176" height="184" rx="10" fill="#16A085"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#FFFFFF">
+    <g transform="translate(72 72)">
+      <path d="M0 40V20L40 0L80 20V40L40 60ZM16 44V25L40 13L64 25V44L40 56Z" fill="none" stroke="#65F5DA" stroke-width="4"/>
+      <circle cx="40" cy="34" r="8" fill="#65F5DA"/>
+      <text x="105" y="24" font-size="16" font-weight="700" letter-spacing="2" fill="#A8F5E7">CORE FOCUS</text>
+      <text x="105" y="60" font-size="31" font-weight="800">CYBERSECURITY</text>
+      <text x="105" y="91" font-size="16" fill="#D4F7F1">Threat detection  /  EDR  /  Defensive systems</text>
+    </g>
+
+    <g transform="translate(626 78)">
+      <text x="44" y="39" text-anchor="middle" font-family="monospace" font-size="44" font-weight="800">Py</text>
+      <text x="44" y="100" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1">PYTHON</text>
+      <text x="44" y="124" text-anchor="middle" font-size="11" fill="#E9E4FF">DEVELOPMENT</text>
+    </g>
+
+    <g transform="translate(830 78)">
+      <path d="M44 0L76 18V54L44 72L12 54V18Z" fill="none" stroke="#CBE1FF" stroke-width="4"/>
+      <path d="M44 18V54M12 36H76" stroke="#CBE1FF" stroke-width="3"/>
+      <text x="44" y="104" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1">AZURE</text>
+      <text x="44" y="128" text-anchor="middle" font-size="11" fill="#D8E8FF">CLOUD</text>
+    </g>
+
+    <g transform="translate(1034 78)">
+      <circle cx="40" cy="32" r="28" fill="none" stroke="#C8FFF1" stroke-width="4"/>
+      <circle cx="40" cy="32" r="8" fill="#C8FFF1"/>
+      <path d="M40 4V60M12 32H68M20 12L60 52M60 12L20 52" stroke="#C8FFF1" stroke-width="2" opacity=".7"/>
+      <text x="40" y="104" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1">AI</text>
+      <text x="40" y="128" text-anchor="middle" font-size="11" fill="#D9FFF5">TOOLS</text>
+    </g>
+  </g>
+</svg>
