@@ -1,28 +1,53 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aadityazenith"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=aadityazenith&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F187110336%3Fu%3D40f0124b51eaa709f22b4ad6c9f8fb08b5509824%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=aadityazenith&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F187110336%3Fu%3D40f0124b51eaa709f22b4ad6c9f8fb08b5509824%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of aadityazenith's projects" />
-</picture></a>
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=aadityazenith&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=aadityazenith&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+# Hi, I'm Aaditya Kumar
 
-<a href="https://github.com/aadityazenith">GitHub</a>
+**B.Tech Cybersecurity Student | Python Developer | Security Enthusiast**
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=aadityazenith&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=aadityazenith&mode=dark&v=2026-11-11" width="100%" alt="About aadityazenith: Open-source maintainer" />
-</picture>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/AadityaZenith/portfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AadityaZenith)
 
-### Up close
+</div>
 
-<a href="https://github.com/AadityaZenith/ArcadeNova-3D"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=aadityazenith&i=0&r=ArcadeNova-3D&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=aadityazenith&i=0&r=ArcadeNova-3D&mode=dark&v=2026-11-11" width="49%" alt="ArcadeNova-3D: " /></picture></a> <a href="https://github.com/AadityaZenith/smell-ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=aadityazenith&i=1&r=smell-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=aadityazenith&i=1&r=smell-ai&mode=dark&v=2026-11-11" width="49%" alt="smell-ai: " /></picture></a>
-<a href="https://github.com/AadityaZenith/AadityaZenith"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=aadityazenith&i=2&r=AadityaZenith&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=aadityazenith&i=2&r=AadityaZenith&mode=dark&v=2026-11-11" width="49%" alt="AadityaZenith: " /></picture></a> <a href="https://github.com/AadityaZenith/portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=aadityazenith&i=3&r=portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=aadityazenith&i=3&r=portfolio&mode=dark&v=2026-11-11" width="49%" alt="portfolio: A modern personal portfolio showcasing my journey as a B.Tech Cybersecurity student, developer, and aspiring cybersecurity professional. The portfolio highlights my technical skills, projects, experience, certifications, and continuous growth in cybersecurity and software development.  Built to present my work, capabilities, and professional journe" /></picture></a>
+## About Me
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=aadityazenith&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=aadityazenith&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+I build practical security tools, developer-focused applications, and cloud projects. I enjoy turning cybersecurity concepts into useful software and continuously improving how systems detect and defend against threats.
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aadityazenith">GitSkins</a></sub>
+- Cybersecurity and endpoint detection
+- Python automation and application development
+- Cloud computing with Microsoft Azure
+- AI-assisted developer tools
+
+## Featured Projects
+
+| Project | Description |
+| --- | --- |
+| [**CyberSentinel EDR**](https://github.com/AadityaZenith/CyberSentinel-EDR) | Python-based endpoint detection and response system with process monitoring, hash scanning, threat detection, and incident logging |
+| [**smell-ai**](https://github.com/AadityaZenith/smell-ai) | AI-powered application for identifying and analyzing smells |
+| [**ArcadeNova 3D**](https://github.com/AadityaZenith/ArcadeNova-3D) | Interactive 3D arcade experience |
+| [**JobPilot AI**](https://github.com/AadityaZenith/JobPilot-AI) | AI-powered job and internship aggregator with Selenium and Streamlit |
+| [**Portfolio**](https://github.com/AadityaZenith/portfolio) | Personal portfolio focused on cybersecurity, projects, certifications, and experience |
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+## GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AadityaZenith&show_icons=true&theme=transparent&title_color=58A6FF&text_color=9FADBC&icon_color=58A6FF&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AadityaZenith&layout=compact&theme=transparent&title_color=58A6FF&text_color=9FADBC&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AadityaZenith&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=9FADBC&dates=9FADBC)
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=AadityaZenith&bg_color=0d1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true)
+
+</div>
