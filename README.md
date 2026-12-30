@@ -53,12 +53,10 @@ I build practical security tools, developer-focused applications, and cloud proj
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AadityaZenith&show_icons=true&theme=transparent&title_color=58A6FF&text_color=9FADBC&icon_color=58A6FF&hide_border=true)
+![Followers](https://img.shields.io/github/followers/AadityaZenith?style=for-the-badge&logo=github&label=Followers&color=58A6FF)
+![Public Repositories](https://img.shields.io/badge/Public%20Repositories-8-58A6FF?style=for-the-badge&logo=github)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AadityaZenith&layout=compact&theme=transparent&title_color=58A6FF&text_color=9FADBC&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AadityaZenith&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=9FADBC&dates=9FADBC)
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=AadityaZenith&bg_color=0d1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true)
+[![View GitHub Contributions](https://img.shields.io/badge/View-GitHub%20Contributions-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AadityaZenith?tab=overview&from=2026-12-01&to=2026-12-30)
+[![View All Repositories](https://img.shields.io/badge/View-All%20Repositories-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AadityaZenith?tab=repositories)
 
 </div>
